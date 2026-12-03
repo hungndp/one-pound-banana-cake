@@ -1,25 +1,25 @@
 // One Pound, One Perfect Banana Cake — make.fun entry.
 // Writes a brown-butter banana pound cake recipe to entry.txt.
 // Node 22 stdlib only: no network, no secrets, deterministic output.
-// The gate needs 1-1000 characters of UTF-8 text; this recipe is 997.
+// The gate needs 1-1000 characters of UTF-8 text; this recipe is 992.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const HEADER = "BROWN-BUTTER BANANA POUND CAKE";
-const SENSORY = "Toffee edges, tender crumb, banana in every bite.";
+const SENSORY = "Nutty scent, toffee edges, dense moist crumb, banana in every bite.";
 const BASE_INGREDIENTS =
-  "1 lb each: 454 g flour, butter, sugar; 8 eggs (454 g); 3 very ripe bananas (454 g).";
+  "1 lb each: 454 g flour, butter, sugar; 8 eggs (454 g); 3 black-speckled bananas (454 g).";
 const LEAVENING = "Plus 1 tsp baking soda, 1 tsp salt, 2 tsp vanilla.";
 const INGREDIENTS = `${BASE_INGREDIENTS} ${LEAVENING}`;
 const STEPS = [
   "1. Heat oven 175°C (350°F). Grease + line a 25 cm tube pan.",
-  "2. Brown butter 5 min till nutty and amber; cool 10 min. Mash bananas, lumps left.",
-  "3. Whisk flour, soda, salt. Beat butter + sugar 5 min till pale; add eggs one at a time, then vanilla, bananas.",
-  "4. Fold flour in 2 batches, 30 sec; stop at the last streak. Pour in.",
-  "5. Bake 60–70 min till a skewer shows moist crumbs, top gold. Cool 15 min in pan, then rack.",
+  "2. Brown butter 5 min till nutty; cool 10 min. Mash bananas lumpy.",
+  "3. Whisk flour, soda, salt. Beat butter + sugar 5 min till pale; add eggs one by one, vanilla, bananas.",
+  "4. Fold flour in 2 batches, 30 sec; stop at last streak. Pour in.",
+  "5. Bake 60–70 min till skewer shows moist crumbs, top gold. Cool 15 min, then rack.",
 ].join("\n");
 const EXTRAS = [
-  "VARIATIONS: (1) Choc swirl: 100 g dark chocolate chunks folded in. (2) Walnut crunch: 60 g chopped walnuts + 2 tbsp sugar on top.",
+  "VARIATIONS: (1) Espresso glaze: 1 tbsp espresso + 100 g sugar over warm cake. (2) Cinnamon swirl: 2 tsp cinnamon + 60 g sugar ribboned in.",
   "TIPS: (1) Moist crumb: black-speckled bananas; pull at moist crumbs, never clean. (2) Even rise: room-temp eggs, middle rack, don't peek before 45 min. (3) Banana flavour: brown butter + ripest bananas; green ones taste of nothing.",
 ].join("\n");
 
